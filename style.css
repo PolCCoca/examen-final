@@ -1,0 +1,46 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f8f3ec;
+    color: #333;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+header {
+    background-color: red;
+
+}
+
+img { 
+    margin-left: 600px;
+    margin-right: 600px;
+}
+
+a {
+    margin-left: 800px;
+    margin-right: 800px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #f3f3f3;
+    flex: content;
+}
+
+h1 {
+    margin-left: 800px;
+    margin-right: 800px;
+}
+
+p {
+    margin-left: 800px;
+    margin-right: 800px;
+}
+
+button {
+    color: rgb(0, 0, 0);
+    background-color: red;
+}
